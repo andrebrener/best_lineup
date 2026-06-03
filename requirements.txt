@@ -1,4 +1,4 @@
-numpy
-pandas
-ipython
-jupyter
+numpy==1.26.4
+pandas==2.2.2
+ipython==8.24.0
+jupyter==1.0.0
